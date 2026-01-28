@@ -1,0 +1,12 @@
+[00:00:00.870] Server  LOG     
+[00:00:00.870] Server  LOG       We detected TypeScript in your project and reconfigured your tsconfig.json file for you.
+[00:00:00.870] Server  LOG       The following suggested values were added to your tsconfig.json. These values can be changed to fit your project's needs:
+
+[00:00:00.870] Server  LOG       	- include was updated to add 'dist/types/**/*.ts'
+[00:00:00.870] Server  LOG       	- include was updated to add 'dist/dev/types/**/*.ts'
+[00:00:00.870] Server  LOG     
+[00:00:00.945] Server  LOG     ✓ Ready in 700ms
+[00:01:23.008] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:02:02.693] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:02:19.762] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:03:10.757] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
